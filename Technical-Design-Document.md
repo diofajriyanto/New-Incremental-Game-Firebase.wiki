@@ -83,7 +83,14 @@ Game manager akan mengeksekusi fungsi auto-collect setiap detik. Dalam fungsi te
 ### 3.3.2Selected Implementation
 Selected Implementation 1 yaitu menggunakan game manager untuk pemanggilan auto collect goldnya
 
+# 4. Technical Design
+## 4.1Class Diagram
 
+[[https://github.com/diofajriyanto/New-Incremental-Game-Firebase/blob/setup-and-fire-analytics/Untitled%20Diagram.jpg]]
+
+## 4.2Activity Diagram
+
+[[https://github.com/diofajriyanto/New-Incremental-Game-Firebase/blob/setup-and-fire-analytics/Untitled%20Diagram%20(1).jpg]]
 
 # 5. Administrative Data
 ## 5.1Database
@@ -102,3 +109,5 @@ Selected Implementation 1 yaitu menggunakan game manager untuk pemanggilan auto 
 ## 6.1 Modul
 ### 6.1.1Description
 Modul ini digunakan untuk mengimplementasikan game Incremental Game yang saya buat
+
+link drive : <a href="https://drive.google.com/file/d/1TzLyAvY7wEL0YnlG5DV3tYP-OAymYJsq/view?usp=sharing"> Technical Design Document </a>
