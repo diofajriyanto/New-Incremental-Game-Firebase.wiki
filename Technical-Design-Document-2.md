@@ -13,7 +13,7 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 - Membuka setiap resource yang tersedia (unlock resource)
 - Menyimpan data ke Local maupun Cloud Firebase
 
-# 2Technical Overview
+# 2. Technical Overview
 ## 2.1Target System Requirements
 Platform/OS: Android 7<br>
 RAM: 512 MB
@@ -42,7 +42,7 @@ Game ini dibuat menggunakan unity engine project 2D (Unity2D), dan menggunakan F
 | Platfrom | Android Mobile  |
 | Programming language | C# |<br>
 
-# 3Technical Feature
+# 3. Technical Feature
 ## 3.1Fitur Upgrade Resourse
 Penjelasan fitur dan problem yang dihadapi, dan solusinya
 
@@ -82,3 +82,23 @@ Pada fitur auto collect gold ini, player dapat menghasilkan gold tanpa harus tap
 Game manager akan mengeksekusi fungsi auto-collect setiap detik. Dalam fungsi tersebut dapat berisi menghitung jumlah gold yang didapat lalu tambahkan ke property total gold pada game manager
 ### 3.3.2Selected Implementation
 Selected Implementation 1 yaitu menggunakan game manager untuk pemanggilan auto collect goldnya
+
+
+
+# 5. Administrative Data
+## 5.1Database
+| Item | Value | Note |
+| ------ | ------ |------  |
+| Email | diofajriyanto22@gmail.com |Email untuk firebasenya  |
+| DB username | Dio | Untuk username |
+| DB password | Fajriyanto | Untuk password  |<br>
+
+# 6. Reusable Codes
+1.GameManager.cs digunakan untuk mengakses Button dan upgrade resource<br>
+2.AchievementController.cs mengatur popup notifikasi pada saat membuka achievement<br>
+3.TapText.cs  digunakan untuk tap tap pada area tap<br>
+4.ResourceController.cs  digunakan untuk mengatur gold info, auto collect dan prefabs UI<br>
+5.AnalysisManager.cs digunakan untuk analisis siapa saya yang bermain game<br>
+## 6.1 Modul
+### 6.1.1Description
+Modul ini digunakan untuk mengimplementasikan game Incremental Game yang saya buat
